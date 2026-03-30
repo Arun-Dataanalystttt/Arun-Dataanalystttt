@@ -16,5 +16,5 @@ I am a Data Science & Analytics student passionate about working with data and t
 - **Other Tools:** Excel, Git, GitHub  
 
 ## 📫 How to Reach Me
-- Email: your-email@example.com  
-- LinkedIn: https://linkedin.com/in/your-profile  
+- Email: arunvenkateswaran2004@gmail.com  
+- LinkedIn: www.linkedin.com/in/arun-v-21071a285
